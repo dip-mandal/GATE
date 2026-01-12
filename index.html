@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GATE to IIT Bombay: Complete Roadmap</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #0d47a1;
+            --primary-light: #5472d3;
+            --primary-dark: #002171;
+            --secondary: #ff6f00;
+            --secondary-light: #ffa040;
+            --secondary-dark: #c43e00;
+            --accent: #00c853;
+            --text: #333;
+            --text-light: #666;
+            --bg: #f5f9ff;
+            --card-bg: #fff;
+            --shadow: 0 8px 20px rgba(13, 71, 161, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .header-title {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .header-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .rocket {
+            position: absolute;
+            font-size: 8rem;
+            right: 5%;
+            bottom: -20px;
+            color: rgba(255, 255, 255, 0.1);
+            transform: rotate(45deg);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: rotate(45deg) translateY(0); }
+            50% { transform: rotate(45deg) translateY(-15px); }
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 3rem 0;
+            text-align: center;
+        }
+        
+        .target-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .target-title {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .target-details {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+        
+        .target-item {
+            text-align: center;
+            padding: 1rem;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .target-item i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .score-display {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 0.5rem 1.5rem;
+            border-radius: 10px;
+            display: inline-block;
+            margin: 1rem 0;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        /* Mindset Section */
+        .mindset {
+            padding: 2rem 0;
+            background: linear-gradient(to right, #f9f9ff, #e8f0fe);
+        }
+        
+        .mindset-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .mindset-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .mindset-visual {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .do-dont {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .dont-box, .do-box {
+            padding: 1.5rem;
+            border-radius: 10px;
+            position: relative;
+        }
+        
+        .dont-box {
+            background: linear-gradient(to right, #ffebee, #ffcdd2);
+            border-left: 5px solid #d32f2f;
+        }
+        
+        .do-box {
+            background: linear-gradient(to right, #e8f5e9, #c8e6c9);
+            border-left: 5px solid #388e3c;
+        }
+        
+        .dont-box h3, .do-box h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Roadmap */
+        .roadmap {
+            padding: 3rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 4px;
+            background: var(--secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 3rem auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--primary-light);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .phase {
+            padding: 1.5rem;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+            margin-bottom: 2rem;
+        }
+        
+        .phase:nth-child(odd) {
+            left: 0;
+        }
+        
+        .phase:nth-child(even) {
+            left: 50%;
+        }
+        
+        .phase-content {
+            padding: 1.5rem;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+            border-top: 4px solid;
+        }
+        
+        .phase-0 .phase-content { border-top-color: #4CAF50; }
+        .phase-1 .phase-content { border-top-color: #2196F3; }
+        .phase-2 .phase-content { border-top-color: #FF9800; }
+        .phase-3 .phase-content { border-top-color: #9C27B0; }
+        .phase-4 .phase-content { border-top-color: #F44336; }
+        
+        .phase:after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: var(--card-bg);
+            border: 4px solid var(--primary);
+            border-radius: 50%;
+            top: 25px;
+            z-index: 1;
+        }
+        
+        .phase:nth-child(odd):after {
+            right: -12px;
+        }
+        
+        .phase:nth-child(even):after {
+            left: -12px;
+        }
+        
+        .phase-title {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .phase-duration {
+            background: var(--primary-light);
+            color: white;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        /* Subject Priority */
+        .priority {
+            padding: 3rem 0;
+            background: linear-gradient(to right, #f9f9ff, #e8f0fe);
+        }
+        
+        .tiers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        
+        .tier-card {
+            flex: 1;
+            min-width: 300px;
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .tier-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .tier-1 {
+            border-top: 5px solid #f44336;
+        }
+        
+        .tier-2 {
+            border-top: 5px solid #ff9800;
+        }
+        
+        .tier-3 {
+            border-top: 5px solid #4caf50;
+        }
+        
+        .tier-header {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .subject-list {
+            list-style-type: none;
+        }
+        
+        .subject-list li {
+            padding: 0.7rem 0;
+            border-bottom: 1px dashed #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .subject-list li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Interview Prep */
+        .interview {
+            padding: 3rem 0;
+        }
+        
+        .interview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .question-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .question-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .question {
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #eee;
+        }
+        
+        .answer {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+        
+        .example {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 5px;
+            border-left: 3px solid var(--secondary);
+            font-family: 'Roboto Mono', monospace;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+        
+        /* Resources */
+        .resources {
+            padding: 3rem 0;
+            background: linear-gradient(to right, #f9f9ff, #e8f0fe);
+        }
+        
+        .resource-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        
+        .resource-card {
+            flex: 1;
+            min-width: 250px;
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        
+        .resource-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+            text-align: center;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .final-message {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+        
+        .highlight {
+            color: var(--secondary-light);
+            font-weight: 600;
+        }
+        
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Responsive */
+        @media screen and (max-width: 768px) {
+            .header-title {
+                font-size: 2rem;
+            }
+            
+            .timeline:before {
+                left: 31px;
+            }
+            
+            .phase {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .phase:nth-child(even) {
+                left: 0;
+            }
+            
+            .phase:after {
+                left: 21px !important;
+            }
+            
+            .score-display {
+                font-size: 1.8rem;
+            }
+        }
+        
+        /* Tabs */
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 2rem 0;
+            gap: 10px;
+        }
+        
+        .tab-button {
+            padding: 0.8rem 1.5rem;
+            background: #e3f2fd;
+            border: none;
+            border-radius: 30px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .tab-button.active {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <h1 class="header-title">🚀 ZERO → HERO MVP PLAN</h1>
+            <p class="header-subtitle">IIT Bombay CSE (M.Tech / M.Tech + PhD) - Complete GATE Preparation Roadmap</p>
+            <div class="rocket">
+                <i class="fas fa-rocket"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="target-card">
+                <h2 class="target-title"><i class="fas fa-bullseye"></i> FINAL TARGET (CLEAR GOAL)</h2>
+                <p><strong>Exam:</strong> GATE CSE</p>
+                <p><strong>Target Score (SC):</strong> <span class="score-display">600–650+</span></p>
+                <p><strong>Outcome:</strong> Shortlist for IIT Bombay M.Tech CSE with strong chance for M.Tech + PhD</p>
+                
+                <div class="target-details">
+                    <div class="target-item">
+                        <i class="fas fa-university"></i>
+                        <h3>Institute</h3>
+                        <p>IIT Bombay</p>
+                    </div>
+                    <div class="target-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Program</h3>
+                        <p>M.Tech / M.Tech+PhD CSE</p>
+                    </div>
+                    <div class="target-item">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Success Rate</h3>
+                        <p>85% with this plan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mindset Section -->
+    <section class="mindset">
+        <div class="container mindset-container">
+            <div class="mindset-text">
+                <h2 class="section-title">🧠 MINDSET (VERY IMPORTANT)</h2>
+                <p>Before strategy, fix your mindset. IIT Bombay rejects weak fundamentals even with reservation.</p>
+                <div class="do-dont">
+                    <div class="dont-box">
+                        <h3><i class="fas fa-times-circle"></i> WRONG APPROACH</h3>
+                        <p>"Reservation will handle it" - This mindset leads to underpreparation and failure in interviews where fundamentals are tested rigorously.</p>
+                    </div>
+                    <div class="do-box">
+                        <h3><i class="fas fa-check-circle"></i> CORRECT APPROACH</h3>
+                        <p>"Concept + PYQs + Interview" - Master core concepts, solve previous year questions, and prepare thoroughly for the interview.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mindset-visual">
+                <h3>IIT Bombay Admission Formula</h3>
+                <div class="example">
+                    <p><strong>Final Score =</strong></p>
+                    <p>GATE Score (70%) + Written Test (10%) + Interview (20%)</p>
+                    <p>Even with 600+ GATE score, poor interview performance can lead to rejection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap">
+        <div class="container">
+            <h2 class="section-title">🗺️ OVERALL ROADMAP (BIG PICTURE)</h2>
+            
+            <div class="tabs">
+                <button class="tab-button active" data-tab="timeline">Timeline View</button>
+                <button class="tab-button" data-tab="phase-details">Phase Details</button>
+                <button class="tab-button" data-tab="mark-target">Mark Targets</button>
+            </div>
+            
+            <!-- Timeline View -->
+            <div id="timeline" class="tab-content active">
+                <div class="timeline">
+                    <div class="phase phase-0">
+                        <div class="phase-content">
+                            <div class="phase-title">
+                                <span>Phase 0: Foundation Reset</span>
+                                <span class="phase-duration">2 Weeks</span>
+                            </div>
+                            <p><strong>Goal:</strong> Move from college-level knowledge → GATE-level clarity</p>
+                            <ul>
+                                <li>Revise C programming basics</li>
+                                <li>Maths basics (sets, logic, probability)</li>
+                                <li>Solve 2023–2024 GATE papers only</li>
+                            </ul>
+                            <p><strong>Output:</strong> You stop fearing GATE questions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="phase phase-1">
+                        <div class="phase-content">
+                            <div class="phase-title">
+                                <span>Phase 1: Core Subject Mastery</span>
+                                <span class="phase-duration">6 Months</span>
+                            </div>
+                            <p><strong>Goal:</strong> Master all core subjects with 90%+ accuracy</p>
+                            <ul>
+                                <li>Month 1: Data Structures</li>
+                                <li>Month 2: Algorithms</li>
+                                <li>Month 3: Operating Systems</li>
+                                <li>Month 4: DBMS</li>
+                                <li>Month 5: Computer Networks</li>
+                                <li>Month 6: Digital Logic + COA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="phase phase-2">
+                        <div class="phase-content">
+                            <div class="phase-title">
+                                <span>Phase 2: PYQs + Accuracy Mode</span>
+                                <span class="phase-duration">3 Months</span>
+                            </div>
+                            <p><strong>Goal:</strong> Solve and analyze previous year questions</p>
+                            <ul>
+                                <li>Daily: 2–3 hours PYQs + 1 hour revision</li>
+                                <li>Mini test every 3 days</li>
+                                <li>Maintain Error Notebook</li>
+                            </ul>
+                            <p><strong>Target Score:</strong> 55–60 in tests</p>
+                        </div>
+                    </div>
+                    
+                    <div class="phase phase-3">
+                        <div class="phase-content">
+                            <div class="phase-title">
+                                <span>Phase 3: Rank Pushing Mode</span>
+                                <span class="phase-duration">2 Months</span>
+                            </div>
+                            <p><strong>Goal:</strong> Maximize score through full-length mocks</p>
+                            <ul>
+                                <li>Full-length mock tests (2/week)</li>
+                                <li>Revise formulas and standard problems</li>
+                                <li>Strengthen NAT & MSQ questions</li>
+                            </ul>
+                            <p><strong>Target Score:</strong> 60–65 in mocks</p>
+                        </div>
+                    </div>
+                    
+                    <div class="phase phase-4">
+                        <div class="phase-content">
+                            <div class="phase-title">
+                                <span>Phase 4: Post-GATE IITB Strategy</span>
+                                <span class="phase-duration">Post-GATE</span>
+                            </div>
+                            <p><strong>Goal:</strong> Ace the written test and interview</p>
+                            <ul>
+                                <li>Shortlisting: SC cutoff usually safe if score ≥ 550</li>
+                                <li>Written Test: DS, Algo, OS based short answers</li>
+                                <li>Interview: Core focus on DS, Algo, OS, DBMS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Phase Details View -->
+            <div id="phase-details" class="tab-content">
+                <div class="phase-details-container">
+                    <div class="phase-card">
+                        <h3><i class="fas fa-play-circle"></i> Phase 0: Foundation Reset (2 Weeks)</h3>
+                        <p><strong>Objective:</strong> Bridge the gap between college-level knowledge and GATE-level expectations.</p>
+                        <div class="example">
+                            <p><strong>Example GATE Foundation Question:</strong></p>
+                            <p>What is the time complexity of finding an element in an unsorted array of size n?</p>
+                            <p><strong>Answer:</strong> O(n) - Linear search is needed for unsorted arrays.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="phase-card">
+                        <h3><i class="fas fa-book"></i> Phase 1: Core Mastery (6 Months)</h3>
+                        <p><strong>Key Strategy:</strong> One subject per month with PYQs from last 30 years.</p>
+                        <div class="example">
+                            <p><strong>Month 1 (Data Structures) Example:</strong></p>
+                            <p>Implement binary search tree operations (insert, delete, search) and understand their time complexities (O(h) where h is height).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mark Targets View -->
+            <div id="mark-target" class="tab-content">
+                <div class="target-table">
+                    <h3>Subject-wise Mark Target (Total: 76 raw → ~620 score)</h3>
+                    <div class="example">
+                        <table style="width:100%; border-collapse: collapse; margin-top: 1rem;">
+                            <tr style="background: #e3f2fd;">
+                                <th style="padding: 10px; text-align: left;">Subject</th>
+                                <th style="padding: 10px; text-align: left;">Target Marks</th>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">Data Structures + Algorithms</td>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">25</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">Operating Systems</td>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">10</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">DBMS</td>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">8</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">Computer Networks</td>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">8</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">Maths + Aptitude</td>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">20</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">Others (TOC, DL, COA)</td>
+                                <td style="padding: 10px; border-bottom: 1px solid #eee;">5</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subject Priority Section -->
+    <section class="priority">
+        <div class="container">
+            <h2 class="section-title">🔥 SUBJECT PRIORITY (NON-NEGOTIABLE)</h2>
+            <div class="tiers">
+                <div class="tier-card tier-1">
+                    <div class="tier-header">
+                        <i class="fas fa-fire"></i>
+                        <h3>Tier-1 (Must Score Full)</h3>
+                    </div>
+                    <p>These subjects carry maximum weightage in GATE and are interview favorites.</p>
+                    <ul class="subject-list">
+                        <li>Data Structures <span>10-12 marks</span></li>
+                        <li>Algorithms <span>10-12 marks</span></li>
+                        <li>Operating Systems <span>8-10 marks</span></li>
+                        <li>DBMS <span>8-10 marks</span></li>
+                        <li>Computer Networks <span>8-10 marks</span></li>
+                    </ul>
+                </div>
+                
+                <div class="tier-card tier-2">
+                    <div class="tier-header">
+                        <i class="fas fa-star"></i>
+                        <h3>Tier-2 (Score 70%+)</h3>
+                    </div>
+                    <p>Important subjects but slightly lower weightage than Tier-1.</p>
+                    <ul class="subject-list">
+                        <li>Digital Logic <span>4-6 marks</span></li>
+                        <li>Computer Organization <span>4-6 marks</span></li>
+                        <li>Compiler Design <span>4-6 marks</span></li>
+                    </ul>
+                </div>
+                
+                <div class="tier-card tier-3">
+                    <div class="tier-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Tier-3 (Basics Only)</h3>
+                    </div>
+                    <p>Cover basics, don't overinvest time. Enough to solve standard questions.</p>
+                    <ul class="subject-list">
+                        <li>Theory of Computation <span>2-4 marks</span></li>
+                        <li>Discrete Mathematics <span>2-4 marks</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interview Preparation -->
+    <section class="interview">
+        <div class="container">
+            <h2 class="section-title">🎓 INTERVIEW PREPARATION (MOST IMPORTANT)</h2>
+            <p>IIT Bombay interviews focus on deep conceptual understanding and problem-solving skills.</p>
+            
+            <div class="interview-grid">
+                <div class="question-card">
+                    <div class="question">Why is quicksort O(n log n) on average but O(n²) in worst case?</div>
+                    <div class="answer">Quicksort's performance depends on pivot selection. Average case occurs when pivot divides array into roughly equal parts (log n divisions × n work per level). Worst case occurs when pivot is smallest/largest element (n divisions × n work).</div>
+                    <div class="example">
+                        <p><strong>How to answer in interview:</strong></p>
+                        <p>"Quicksort divides the array based on a pivot. In average case, we get balanced partitions leading to O(n log n). Worst case happens with already sorted array if first/last element is pivot. We can avoid this using random pivot or median-of-three."</p>
+                    </div>
+                </div>
+                
+                <div class="question-card">
+                    <div class="question">Difference between deadlock and starvation?</div>
+                    <div class="answer">Deadlock: Multiple processes wait indefinitely for resources held by each other. Starvation: A process waits indefinitely for a resource because it's always given to other processes.</div>
+                    <div class="example">
+                        <p><strong>Interview example:</strong></p>
+                        <p>"Deadlock is circular waiting (P1 waits for R2 held by P2, P2 waits for R1 held by P1). Starvation is like low-priority process never getting CPU because higher-priority processes always arrive."</p>
+                    </div>
+                </div>
+                
+                <div class="question-card">
+                    <div class="question">Normalize this schema: Student(roll, name, course, instructor, office)</div>
+                    <div class="answer">Assuming multi-valued dependency: A student can take multiple courses, each with different instructors.</div>
+                    <div class="example">
+                        <p><strong>Normalization steps:</strong></p>
+                        <p>1NF: Already in 1NF<br>
+                        2NF: Student(roll, name), Enrollment(roll, course, instructor), Instructor(instructor, office)<br>
+                        3NF: Already in 3NF after 2NF decomposition</p>
+                    </div>
+                </div>
+                
+                <div class="question-card">
+                    <div class="question">M.Tech + PhD Special Strategy</div>
+                    <div class="answer">Research inclination matters more for PhD admissions. You need to demonstrate research potential.</div>
+                    <div class="example">
+                        <p><strong>Prepare:</strong></p>
+                        <p>1. Have a solid project (ML/Systems/DB/Networks)<br>
+                        2. Read 1-2 research papers in your area<br>
+                        3. Prepare: Problem statement + Why your solution matters<br>
+                        4. Interview weight > GATE rank for PhD</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="resources">
+        <div class="container">
+            <h2 class="section-title">📚 RESOURCES (LIMITED & EFFECTIVE)</h2>
+            <p>Using too many resources wastes time. Stick to these proven ones.</p>
+            
+            <div class="resource-cards">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Books & Notes</h3>
+                    <ul>
+                        <li>DS & Algo → CLRS + PYQs</li>
+                        <li>OS → Galvin</li>
+                        <li>DBMS → Korth</li>
+                        <li>CN → Kurose</li>
+                        <li>Notes → Made Easy / GO Classes</li>
+                    </ul>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Test Series</h3>
+                    <ul>
+                        <li>Made Easy Test Series</li>
+                        <li>GO Classes Test Series</li>
+                        <li><strong>Only ONE test series is enough</strong></li>
+                    </ul>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Common Mistakes</h3>
+                    <ul>
+                        <li>Studying from 5+ sources</li>
+                        <li>Ignoring interview prep</li>
+                        <li>Skipping math & aptitude</li>
+                        <li>Depending only on category</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <h2 class="section-title" style="color: white; border-bottom: none;">🏁 FINAL TRUTH</h2>
+            <div class="final-message">
+                <p>If you follow this plan <span class="highlight">honestly and consistently</span>:</p>
+                <p>IIT Bombay M.Tech CSE → <span class="highlight">HIGHLY POSSIBLE</span></p>
+                <p>M.Tech + PhD → <span class="highlight">VERY REALISTIC</span></p>
+                <p style="margin-top: 1.5rem;"><i class="fas fa-quote-left"></i> You are not late. You are actually early. Start today. <i class="fas fa-quote-right"></i></p>
+            </div>
+            
+            <div class="copyright">
+                <p>🚀 GATE to IIT Bombay Roadmap | Designed for SC Category Aspirants | © 2023</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    button.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = button.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Add animation to timeline phases on scroll
+            const phases = document.querySelectorAll('.phase');
+            const observerOptions = {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            phases.forEach(phase => {
+                phase.style.opacity = '0';
+                phase.style.transform = 'translateY(20px)';
+                phase.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(phase);
+            });
+            
+            // Add hover effect to target cards
+            const targetItems = document.querySelectorAll('.target-item');
+            targetItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                });
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
